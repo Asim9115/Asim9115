@@ -1,6 +1,6 @@
 # Hi, I'm Asim Khan 👋
 
-**Computer Engineering Student | Backend & Systems Engineering**
+### Backend Engineering | Systems | Infrastructure
 
 I'm a final-year Computer Engineering student interested in building backend systems and understanding the infrastructure underneath them.
 
@@ -14,13 +14,13 @@ I enjoy building things from scratch, figuring out how they work internally, and
 
 ### 01. Containerix — Self-Hosted Mini PaaS
 
-**Go · Docker · Linux · cgroup v2 · SQLite · Caddy · SSE**
+**Go · Gin · Docker · Linux cgroup v2 · SQLite · Caddy · SSE**
 
-[![Containerix](https://img.shields.io/badge/GitHub-Containerix-181717?style=for-the-badge&logo=github)](https://github.com/Asim9115/containerix)
+
 
 A lightweight, self-hosted deployment platform that turns a GitHub repository into a running application.
 
-It started with a question:
+It started with a simple question:
 
 > What actually happens behind the deploy button on platforms like Render?
 
@@ -28,9 +28,10 @@ That question evolved into building a deployment engine that handles:
 
 - Asynchronous deployment jobs and execution.
 - Docker image building and container lifecycle management.
+- Persistent deployment state.
 - CPU and memory isolation using Linux cgroup v2.
-- Persistent deployment state and port allocation.
 - Real-time build and runtime log streaming using SSE.
+- Port allocation and container tracking.
 - Reverse proxy routing with Caddy.
 - Startup reconciliation to detect and recover from stale container state.
 
@@ -42,9 +43,9 @@ That question evolved into building a deployment engine that handles:
 
 **Go · Linux · PostgreSQL · systemd · HTTP · Discord**
 
-[![Incidentix](https://img.shields.io/badge/GitHub-Incidentix-181717?style=for-the-badge&logo=github)](https://github.com/Asim9115/incidentix)
 
-A lightweight Linux monitoring agent designed to help understand what is happening inside a server when something goes wrong.
+
+A lightweight Linux monitoring agent designed to help understand what's happening inside a server when something goes wrong.
 
 The idea started with another question:
 
@@ -86,40 +87,90 @@ Some of the interesting engineering challenges:
 
 ---
 
+## 📟 Developer Terminal
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/USER-asim-00ADD8?style=flat-square&logo=linux&logoColor=white](https://img.shields.io/badge/USER-asim-00ADD8?style=flat-square\&logo=linux\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SYSTEM-Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/SYSTEM-Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/SHELL-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white](https://img.shields.io/badge/SHELL-Bash-4EAA25?style=flat-square\&logo=gnubash\&logoColor=white)" /> \</p>
+
+```bash
+┌──(asim㉿linux)-[~]
+└─$ whoami
+
+Asim Khan
+Backend & Systems Engineering Enthusiast
+
+┌──(asim㉿linux)-[~]
+└─$ cat interests.txt
+
+[+] Backend Engineering
+[+] Databases & Transactions
+[+] Concurrency & Synchronization
+[+] Linux & Containers
+[+] Cloud Infrastructure
+[+] Distributed Systems
+
+┌──(asim㉿linux)-[~]
+└─$ ls ~/projects
+
+containerix/
+incidentix/
+virtualstox/
+
+┌──(asim㉿linux)-[~]
+└─$ cat current_status.txt
+
+Learning      : Always
+Building      : In Progress
+Debugging     : Probably
+Coffee        : Required
+
+┌──(asim㉿linux)-[~]
+└─$ echo "Always building. Always learning."
+
+Always building. Always learning.
+
+┌──(asim㉿linux)-[~]
+└─$ _
+```
+
+---
+
 ## ⚙️ Tech Stack
 
 **Languages**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+
+\
+
 
 **Backend & Databases**
 
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-**Infrastructure & Tools**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square)
+
+\
+
+
+**Infrastructure, DevOps & Tools**
+
+
+
+
+
+
+\
+
 
 ---
 
 ## 🧠 Areas of Interest
 
-- Backend architecture and system design
-- Database internals and transaction management
-- Concurrency and synchronization
-- Linux internals and process management
-- Containers and resource isolation
-- Distributed systems and cloud infrastructure
+- Backend architecture and system design.
+- Database internals and transaction management.
+- Concurrency and synchronization.
+- Linux internals and process management.
+- Containers and resource isolation.
+- Distributed systems and cloud infrastructure.
 
 I care about understanding why a system works, where it can fail, and what trade-offs are involved in designing it.
 
@@ -127,40 +178,53 @@ I care about understanding why a system works, where it can fail, and what trade
 
 ## 💻 Problem Solving
 
-- 340+ LeetCode problems solved.
-- Top 100 / 600 — DSA Competition, ACM RAIT Nerul.
-- 1st Prize — Build vs Break Competition, AIKTC.
+- **400+** LeetCode problems solved.
+- **Top 100 / 600** — DSA Competition, ACM RAIT Nerul.
+- **1st Prize** — Build vs Break Competition, AIKTC.
 
 ---
 
 ## 📚 Currently Exploring
 
-- Distributed systems
-- Database internals
-- Linux internals
-- Backend system design
-- Containerization and cloud infrastructure
+- Distributed systems.
+- Database internals.
+- Linux internals.
+- Backend system design.
+- Containerization and cloud infrastructure.
 
 ---
 
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Asim9115&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Asim9115&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Asim9115\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Asim9115&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Asim9115\&layout=compact\&theme=transparent\&hide_border=true)" />
+\</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Asim9115&layout=compact&theme=transparent&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Asim9115&theme=transparent&hide_border=true)
-
----
-
-## 🌐 Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Asim9115)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/asim9115)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/asim9115)
-
-📧 **Email:** khanasimali20@gmail.com
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Asim9115&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Asim9115\&theme=transparent\&hide_border=true)" />
+\</p>
 
 ---
 
-*"Building systems, understanding the internals, and learning by doing."*
+## 🌐 Find Me
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/Asim9115](https://github.com/Asim9115)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/asim9115](https://linkedin.com/in/asim9115)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/asim9115](https://leetcode.com/asim9115)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
+&#x20; \</a>
+\</p>
+
+📧 **Email:** [khanasimali20@gmail.com](mailto\:khanasimali20@gmail.com)
+
+---
+
+\<p align="center">
+&#x20; \<i>"Building systems, understanding the internals, and learning by doing."\</i>
+\</p>
