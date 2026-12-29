@@ -196,14 +196,9 @@ I care about understanding why a system works, where it can fail, and what trade
 
 ## 📊 GitHub Activity
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Asim9115&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Asim9115\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Asim9115&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Asim9115\&layout=compact\&theme=transparent\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Asim9115&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Asim9115\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Asim9115&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Asim9115\&layout=compact\&theme=transparent\&hide_border=true)" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Asim9115&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Asim9115\&theme=transparent\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Asim9115&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Asim9115\&theme=transparent\&hide_border=true)" /> \</p>
 
 ---
 
